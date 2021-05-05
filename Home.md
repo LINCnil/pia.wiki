@@ -1,1 +1,1 @@
-Welcome to the pia wiki!
+You can find the process to install the Frontend and/or the Backend on this page: https://github.com/LINCnil/pia-back/wiki
